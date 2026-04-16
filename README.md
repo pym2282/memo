@@ -11,24 +11,16 @@
 ## 1. 가상환경 생성
 
 ```powershell
-"C:\Users\user\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\python.exe" -m venv C:\workspace\LLM
+python -m venv C:\workspace\LLM
 ```
 
 ---
 
 ## 2. 가상환경 활성화
 
-### PowerShell (최초 1회 실행 정책 설정)
-```powershell
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
-```
-
 ### 활성화
 ```powershell
-# PowerShell
-C:\workspace\LLM\Scripts\activate.ps1
-
-# CMD (더 안정적)
+# CMD (권장)
 C:\workspace\LLM\Scripts\activate.bat
 ```
 
